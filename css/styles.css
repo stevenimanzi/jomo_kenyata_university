@@ -389,11 +389,21 @@ a{
     left: 120vh;
   }
    .reserch-news-content{
-    height: 60vh;
+    height: 65vh;
     width: 100%;
     background-color: rgba(118, 207, 44, 0.89);
     position: relative;
     display: flex !important;
+  }
+  .reserch-news-content .btn{
+    display: block !important;
+    position: absolute;
+    bottom: 15px;
+    right: 200px;
+    font-size: 18px;
+    padding: 7px;
+    width: 150px;
+    border-radius: 50px;
   }
   .nw-card{
     height: 45vh;
